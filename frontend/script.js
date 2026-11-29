@@ -1,12 +1,12 @@
 /**
  * YouShop Creator Bot — Frontend Script
  *
- * Configure a URL da API aqui:
- * - Desenvolvimento local: http://localhost:8000
- * - Produção (Render.com): https://seu-app.onrender.com
+ * URL da API em produção (Render.com). Para testar localmente contra o
+ * backend local, defina `window.YOUSHOP_API_URL = "http://localhost:8000"`
+ * antes deste script (ex: numa tag <script> inline no index.html).
  */
 
-const API_URL = window.YOUSHOP_API_URL || "http://localhost:8000";
+const API_URL = window.YOUSHOP_API_URL || "https://youshop-creator-bot.onrender.com";
 
 // Estado da conversa
 let conversationHistory = [];
