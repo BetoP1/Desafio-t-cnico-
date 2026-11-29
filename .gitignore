@@ -11,3 +11,9 @@ venv/
 
 # Banco de dados local (gerado em runtime)
 data/youshop.db
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
